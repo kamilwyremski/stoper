@@ -33,3 +33,5 @@ npm run test:unit
 ```sh
 npm run lint
 ```
+
+Jeśli to narzędzie okazało się dla Ciebie przydatne, możesz postawić mi wirtualną kawę: https://buymeacoffee.com/kamil.wyremski
